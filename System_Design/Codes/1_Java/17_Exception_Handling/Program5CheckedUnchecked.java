@@ -10,7 +10,6 @@ public class Program5CheckedUnchecked{
             String str = br.readLine();
             System.out.println(str);
         } catch (IOException e) {
-            // TODO Auto-generated catch block
             e.printStackTrace();
         }
 
